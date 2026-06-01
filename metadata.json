@@ -1,0 +1,6 @@
+{
+  "name": "Académie et Tournois Sportifs",
+  "description": "Navigateur interactif et simulateur de console Java pour la gestion d'une académie de sports et de tournois (Moteur OOP avec simulateur de Terminal, interface d'administration graphique et navigateur de code source Java).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
