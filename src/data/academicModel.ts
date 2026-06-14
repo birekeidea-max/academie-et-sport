@@ -1,6 +1,9 @@
 export interface Joueur {
   nom: string;
   age: number;
+  maillot?: string; // "emerald" | "blue" | "red" | "amber" | "violet"
+  numero?: number; // Jersey number
+  photo?: string; // Optional Base64 or object URL of photo
 }
 
 export interface DisciplineType {
@@ -17,12 +20,15 @@ export interface TournoiType {
   planifie: boolean;
   participants: string[]; // names of registered players
   minParticipants: number;
-  demarre: boolean;
+  demarre: boolean; // Warmup / relaxed state in stadium
+  matchDemarre?: boolean; // Fully active match playing state!
+  matchLogs?: string[]; // Live stadium game comments
+  scores?: Record<string, number>; // Live scores
 }
 
 export const INITIAL_JOUEURS: Joueur[] = [
-  { nom: "theophile", age: 18 },
-  { nom: "michel", age: 25 }
+  { nom: "theophile", age: 18, maillot: "emerald", numero: 10 },
+  { nom: "michel", age: 25, maillot: "blue", numero: 7 }
 ];
 
 export const DISCIPLINES: DisciplineType[] = [
